@@ -7,7 +7,7 @@
     "ikirere": "./bin/ikirere.js"
   },
   "scripts": {
-    "start": "node bin/ikirere.js"
+    "start": "node init && node bin/ikirere.js"
   },
   "engines": {
     "node": ">=18.3"

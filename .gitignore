@@ -2,7 +2,6 @@
 node_modules/
 
 # Environment variables
-.env
 
 # Logs
 *.log
@@ -11,3 +10,4 @@ npm-debug.log*
 # System files
 .DS_Store
 Thumbs.db
+config.bat
